@@ -35,9 +35,9 @@
 | DS005B6X1386 | Noreencia Beatrice | Data Science Specialist | Data analysis and Project manager |
 | DS009B6Y0668 | Ghiyyas Abiyasha Winardi | Data Science Specialist | Data preparation and processing |
 | AE009B6Y1064 | Muhamad Fazrin Nugraha | Next-Gen AI Engineer | Model development and AI service integration |
-| AE620B6X1333 | Nasywa Salsabiila Romadhona | Next-Gen AI Engineer | AI strategy and feature planning |
+| AE620B6X1333 | Nasywa Salsabiila Romadhona | Next-Gen AI Engineer | AI strategy and Model development support |
 | FS009B6Y0568 | Farhan Harits Prakoso | AI Full-Stack Developer | Backend, database, and AI integration |
-| FS126B6Y1508 | Rama Dwi Nugraha | AI Full-Stack Developer | Frontend and UI/UX |
+| FS126B6Y1508 | Rama Dwi Nugraha | AI Full-Stack Developer | Frontend UI/UX, and Chatbot Integration |
 
 
 
