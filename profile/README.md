@@ -93,7 +93,7 @@ Priority when rules overlap: Reject, then Revision, then Valid. When two session
 | **Main Web App &amp; Parent Portal** *(Full-Stack)* | [`mumtaz-bimbel-dashboard`](https://github.com/KEBAB-SHIIII/mumtaz-bimbel-dashboard) | [app.mumtazbimbel.web.id](https://app.mumtazbimbel.web.id/) |
 | **AI Microservice — ML, RAG, Intent &amp; Sentiment** *(Gen AI)* | [`AI-MODEL-MUMTAZ`](https://github.com/KEBAB-SHIIII/AI-MODEL-MUMTAZ) | [Swagger UI (`/docs`)](https://service-mumtaz-ai.proudgrass-089840c0.indonesiacentral.azurecontainerapps.io/docs) |
 | **Public Landing Page &amp; AI Chatbot** *(Frontend)* | [`mumtaz-bimbel-landing-page`](https://github.com/KEBAB-SHIIII/mumtaz-bimbel-landing-page) | [www.mumtazbimbel.web.id](https://www.mumtazbimbel.web.id/) |
-| **Analytics &amp; Sentiment Dashboard** *(Data Science)* | [`mumtaz-data-science`](https://github.com/KEBAB-SHIIII) | *(isi link live dashboard DS)* |
+| **Analytics &amp; Sentiment Dashboard** *(Data Science)* | [`mumtaz-data-science`](https://github.com/KEBAB-SHIIII/data-science ) | https://mumtazbimbel.streamlit.app/ |
 
 ---
 
